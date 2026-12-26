@@ -29,5 +29,6 @@ typedef struct {
  * @return Название типа дома или "Unknown".
  */
 const char *house_type_to_string(house_type_t type);
+int house_compare(const house_t *a, const house_t *b);
 
 #endif
